@@ -1,4 +1,4 @@
-##Power Switch method
+## Power Switch method
 This is the easiest way to revert your router to its stock firmware.
 
 NOTE: This only applies if the OpenWRT firmware is not loaded on both firmware partitions.
@@ -10,7 +10,7 @@ Step 4: Turn the power back ON and wait for the Power light to turn solid. It sh
 
 TIP: The Power Switch method can be used multiple times, allowing you to go back and forth between the two partitions. One partition will contain the Linksys Production firmware, and the other will contain the OpenWRT firmware. You can revert from the Linksys firmware to the OpenWRT firmware (and vice versa) by using this method.
 
-##SSH method
+## SSH method
 You can recover the Linksys stock firmware by using the basic SSH in PuTTy (for Windows®) and use the following commands:
 
 Determining your router’s current partition
