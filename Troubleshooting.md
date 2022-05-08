@@ -58,7 +58,7 @@ config internal 'ccache'
 
 config internal 'themes'
         option Argon '/luci-static/argon'
-**        option Bootstrap '/luci-static/bootstrap'**
+        option Bootstrap '/luci-static/bootstrap'
         option Material '/luci-static/material'
         option OpenWrt2020 '/luci-static/openwrt2020'
         option OpenTomato '/luci-static/opentomato'
