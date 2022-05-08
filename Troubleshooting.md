@@ -35,7 +35,7 @@ config core 'main'
         option resourcebase '/luci-static/resources'
         option ubuspath '/ubus/'
         option lang 'en'
-**        option mediaurlbase '/luci-static/material'**
+        option mediaurlbase '/luci-static/material'
 
 config extern 'flash_keep'
         option uci '/etc/config/'
