@@ -29,7 +29,7 @@ To learn more about how to configure SQM on your router you can check [this thre
 Add to the LuCiI "Overview" page a section with information on the status of the router ports as shown in the following image (required package *luabitop* is included):
 
 <p align="middle">
-  <img src="images/network_port_status.png" />
+  <img src="https://github.com/ferboiar/wrt32x/blob/linksys/images/network_port_status.png" />
 </p>
 
 
