@@ -35,7 +35,7 @@ Edit the github repo file to set up your configuration in the build, or edit the
 - GitHub file: `configs/files/etc/config/luci_netports`
 - Router file: `/etc/config/luci_netports`
 
-[Here](httphttps://github.com/tano-systems/luci-app-tn-netports/blob/master/README.md:// "Here") are detailed instructions on how to do this configuration.
+[Here](https://github.com/tano-systems/luci-app-tn-netports/blob/master/README.md:// "Here") are detailed instructions on how to do this configuration.
 
 #### Troubleshooting
 - If no data is displayed, check if output is ok. From CLI do: 
