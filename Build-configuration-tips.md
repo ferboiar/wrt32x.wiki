@@ -37,7 +37,7 @@ Edit the github repo file to set up your configuration in the build, or edit the
 
 [Here](https://github.com/tano-systems/luci-app-tn-netports/blob/master/README.md:// "Here") are detailed instructions on how to do this configuration.
 
-#### Troubleshooting
+### Troubleshooting
 - If no data is displayed, check if output is ok. From CLI do: 
 ```
 'echo '{}' | /usr/libexec/rpcd/netports call getPortsInfo' 
