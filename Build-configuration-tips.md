@@ -28,7 +28,10 @@ To learn more about how to configure SQM on your router you can check [this thre
 ## <a name="network_port_status"></a>Network interfaces ports status
 Add to the LuCiI "Overview" page a section with information on the status of the router ports as shown in the following image (required package *luabitop* is included):
 
-imagen aqui
+<p align="middle">
+  <img width="300" height="auto" src="images/network_port_status.png" />
+</p>
+
 
 Edit the github repo file to set up your configuration in the build, or edit the file directly on your router once the firmware is installed.
 
