@@ -1,4 +1,4 @@
-## Netdata SQM char:
+## <a name="netdata_sqm_char"></a>Netdata SQM char
 
 You can edit the github repo file to include your configuration in the build, or edit the file directly on your router once the firmware is installed.
 
