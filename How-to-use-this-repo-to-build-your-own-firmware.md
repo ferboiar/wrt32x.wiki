@@ -35,7 +35,7 @@ sudo ./functions.sh CCACHE_SETUP
 
 after 2 or 3h of compilation you will see new files into "Artifacs".
 
-### Flashing process for wrt32x
+## Flashing process for wrt32x
 If you are not sure about your kernel partition size do a sysupgrade from command line [Increasing mamba and venom kernel partition to 6MB](https://forum.openwrt.org/t/increasing-mamba-and-venom-kernel-partition-to-6mb)
 
 1. Verify compatibility
