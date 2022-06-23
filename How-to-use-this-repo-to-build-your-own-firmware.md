@@ -35,6 +35,13 @@ sudo ./functions.sh CCACHE_SETUP
 
 after 2 or 3h of compilation you will see new files into "Artifacs".
 
+**NOTES**  
+- Note that your repo needs to be public, otherwise you have a strict monthly limit on how many minutes you can use.
+- Your session can run for up to six hours. Don't forget to close it after finishing your work, otherwise you will continue to occupy this virtual machine, making it impossible for others to use it normally.
+- Please check the [GitHub Actions Terms of Service](https://docs.github.com/en/github/site-policy/github-additional-product-terms#5-actions-and-packages). According to the TOS the repo that contains these files needs to be the same one where you're developing the project that you're using it for, and specifically that you are using it for the "_production, testing, deployment, or publication of [that] software project_".
+
+Build OpenWrt using GitHub Actions: [Instructions (Use translator)](https://p3terx.com/archives/build-openwrt-with-github-actions.html)
+
 ## Flashing process for wrt32x
 If you are not sure about your kernel partition size do a sysupgrade from command line [Increasing mamba and venom kernel partition to 6MB](https://forum.openwrt.org/t/increasing-mamba-and-venom-kernel-partition-to-6mb)
 
@@ -54,13 +61,6 @@ You must always use a factory image when flashing to or away from a resized buil
 Two times, to do the change from both boot partitions. Once, you will be capable of install updates without do this again
 
 _______________________________________________________________________
-
-### TIPS
-- Note that your repo needs to be public, otherwise you have a strict monthly limit on how many minutes you can use.
-- Your session can run for up to six hours. Don't forget to close it after finishing your work, otherwise you will continue to occupy this virtual machine, making it impossible for others to use it normally.
-- Please check the [GitHub Actions Terms of Service](https://docs.github.com/en/github/site-policy/github-additional-product-terms#5-actions-and-packages). According to the TOS the repo that contains these files needs to be the same one where you're developing the project that you're using it for, and specifically that you are using it for the "_production, testing, deployment, or publication of [that] software project_".
-
-Build OpenWrt using GitHub Actions: [Instructions (Use translator)](https://p3terx.com/archives/build-openwrt-with-github-actions.html)
 
 ## Advanced
 ### SSH by using [ngrok](https://ngrok.com/)
