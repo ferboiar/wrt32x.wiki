@@ -1,1 +1,1 @@
-Welcome to the wrt32x wiki!
+Welcome to the OpenWRT firmware autobuilder wiki!
